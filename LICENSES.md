@@ -15,3 +15,5 @@ eSpeak NG is free software: you may copy, change and share it under the GNU Gene
 **What we don't know:** the authors of phonemizer have not published which eSpeak NG version they compiled, or the build steps. We link to the sources we know of. If you need help finding the source, write to hello@builtbytariq.com.
 
 The update files without the narrator (1.1.0 to 1.6.0) don't contain these parts.
+
+From **1.8.3** on, update files no longer contain `kokoro-web.js` (so no eSpeak NG). The app downloads that file itself from the public npm mirror jsDelivr when someone first presses Play, and checks its sha256. `www/js/ort-jsep.js` (Transformers.js and ONNX Runtime Web) is still included.
