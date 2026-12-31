@@ -1,7 +1,14 @@
 {
-  "version": "1.9.2",
+  "version": "1.10.0",
   "starter": 1,
-  "sha256": "0527f1cd39d1669760b20a5c74a0c1477700d184d104dc51ab8a0f58491914a4",
-  "signature": "wpp/s4AZMxcRimdrHTd+s+cScSUHM7grkkXxU1W+q2lvIO0cU6xxbwbUgnJHhJwXnRlWzxUOuBbX8/DwKQ7lCA==",
-  "size": 146829
+  "sha256": "8eb66710617cfc0a89266ec073210cf18488cce759f436b168af9e5a81a0deab",
+  "signature": "L3Zk4fkpDEsYcqLkH7U6jRLTPJmQ5tXMfITAR3DvNqg0ZC1xezNyATPNKeC4m68KWKS/SuZq6IOEcRTh6gw7BQ==",
+  "notes": [
+    "Settings now shows what is new in this version and the history of earlier ones.",
+    "After an update, a short line tells you which version you now have.",
+    "Windows app: you can read what a new version changes before you download it.",
+    "If your library is open in another tab, Vellum now says so even when opening takes too long."
+  ],
+  "notesSignature": "txixVCZxkM9jqKTHBUzgAvxFsyxtpB0cUIQpPTic5VKpf0A01PE+0VObdcSoTyikgtP0Uy9DjKHyDh0XRXduDw==",
+  "size": 150746
 }
